@@ -1,0 +1,1 @@
+python main.py -c https://samsungu.udemy.com/course/nodejs-express-mongodb-bootcamp -b T2YS07eUyfiOQgsPx9EVF5igq11UXQfCHlMJDEpV -o "Downloads" -q 1080 --download-captions --download-assets --download-quizzes --concurrent-downloads 10 -l vn,en --browser firefox
